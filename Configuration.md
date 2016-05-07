@@ -1,1 +1,47 @@
-WIP
+## Contest
+
+`auto-start: false`
+
+Toggle starting the fishing contest when the plugin was enabled.
+You can use the contest as your new server contents by using this function.
+
+`ranking-limit: 3`
+
+The number of top records that would be displayed in the ranking.
+When it's set to '5', '/morefish top' command will show the ranking by 5th record.
+
+## Messages
+
+`catch-fish`
+
+The message that would be sent when someone caught a fish.
+
+`get-1st`
+
+The message that would be sent when someone got new 1st.
+
+`announce: -1`
+
+The way to send the messages.
+'-1' means server broadcast, '0' is only for the player, and the positive number means the radius of announcing messages.
+When this number is set to '100', the players in 100 blocks will receive the message.
+
+`contest-start`
+
+The message that would be sent when the fishing contest started.
+
+`contest-stop`
+
+The message that would be sent when the fishing contest ended.
+
+`show-ranking: true`
+
+Set whether the final ranking would be displayed when the contest ended.
+
+`contest-top`
+
+The message that would be sent when '/morefish top' command was sent.
+
+## Fish List
+
+For details, see Custom Fish Tutorial.
