@@ -2,10 +2,10 @@
 
 Give user ability to control the fishing contest.
 
-*Default:* OP
+**Default:** OP
 
 ## morefish.top
 
 Player with this permission can use /morefish top command.
 
-*Default:* OP
+**Default:** OP
