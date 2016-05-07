@@ -1,9 +1,9 @@
 Welcome to the MoreFish wiki!
 
-# Documentation Pages
-* Commands
-* Permissions
-* Configuration
+## Documentation Pages
+* [Commands](https://github.com/elsiff/MoreFish/wiki/Commands)
+* [Permissions](https://github.com/elsiff/MoreFish/wiki/Permissions)
+* [Configuration](https://github.com/elsiff/MoreFish/wiki/Configuration)
 
-# Useful Links
+## Useful Links
 * Spigot Resources
