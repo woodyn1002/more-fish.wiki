@@ -51,8 +51,8 @@ Set whether the final ranking would be displayed when the contest ended.
 The message that would be sent when '/morefish top' command was sent.
 
 **Variables:**
-* %rank% - The numeric rank of player
 * %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
+* %number% - The numeric rank of player
 * %player% - The name of fisher
 * %length% - The length of fish
 * %fish% - The name of fish
