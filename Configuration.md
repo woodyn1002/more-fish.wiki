@@ -16,6 +16,14 @@ When it's set to '5', '/morefish top' command will show the ranking by 5th recor
 
 The message that would be sent when someone caught a fish.
 
+**Variables:**
+* %player% - The name of fisher
+* %length% - The length of fish
+* %rarity% - The rarity of fish (upper case)
+* %raritycolor% - The color of rarity
+* %fish% - The name of fish
+* %fishwithrarity% - The text whose format is "RARITY Fish Name" (with color)
+
 `get-1st`
 
 The message that would be sent when someone got new 1st.
@@ -41,6 +49,13 @@ Set whether the final ranking would be displayed when the contest ended.
 `contest-top`
 
 The message that would be sent when '/morefish top' command was sent.
+
+**Variables:**
+* %rank% - The numeric rank of player
+* %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
+* %player% - The name of fisher
+* %length% - The length of fish
+* %fish% - The name of fish
 
 ## Fish List
 
