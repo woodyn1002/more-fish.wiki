@@ -17,7 +17,7 @@ Start the fishing contest.
 * morefish.admin
 
 **Usage:** start (runningTime)
-* runningTime - The running time of the contest. The unit is seconds.
+* runningTime - The running time of the contest. Its unit is seconds.
 
 **Sample:**
 /morefish start 300 - Hold the fishing contest for 5 minutes.
