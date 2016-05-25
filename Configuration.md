@@ -1,4 +1,4 @@
-## Contest
+## General
 
 `check-update: true`
 
@@ -64,6 +64,34 @@ When it's set to '5', '/morefish top' command will show the ranking by 5th recor
 * %player% - The name of fisher
 * %length% - The length of fish
 * %fish% - The name of fish
+
+## Item Format
+
+`display-name: "%raritycolor%%fish%"`
+
+The display name of fish item.
+
+**Variables:**
+* %player% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
+* %rarity% - The rarity of fish (upper case)
+* %raritycolor% - The color of rarity
+* %fish% - The name of fish
+
+```
+lore:
+- "&7%length%cm"
+- "&7Caught by %player%"
+```
+
+The lore of fish item.
+
+**Variables:**
+* %player% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
+* %rarity% - The rarity of fish (upper case)
+* %raritycolor% - The color of rarity
+* %length% - The length of fish
+* %fish% - The name of fish
+* %date% - The date when the fish was caught
 
 ## Fish List
 
