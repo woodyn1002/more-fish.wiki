@@ -1,14 +1,17 @@
 ## Contest
 
+`check-update: true`
+
+Toggle the new version notice.
+
 `auto-start: false`
 
 Toggle starting the fishing contest when the plugin was enabled.  
 You can use the contest as your new server contents by using this function.
 
-`ranking-limit: 3`
+`only-for-contest: false`
 
-The number of top records that would be displayed in the ranking.  
-When it's set to '5', '/morefish top' command will show the ranking by 5th record.
+If true, don't change the vanilla fishing unless the contest has started.
 
 ## Messages
 
@@ -49,6 +52,11 @@ Set whether the final ranking would be displayed when the contest ended.
 `contest-top`
 
 The message that would be sent when '/morefish top' command was sent.
+
+`ranking-limit: 3`
+
+The number of top records that would be displayed in the ranking.  
+When it's set to '5', '/morefish top' command will show the ranking by 5th record.
 
 **Variables:**
 * %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
