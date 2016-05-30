@@ -7,4 +7,4 @@ Welcome to the MoreFish wiki!
 * [Custom Fish Tutorial](https://github.com/elsiff/MoreFish/wiki/Custom-Fish-Tutorial)
 
 ## Useful Links
-* [Spigot Resources](https://www.spigotmc.org/resources/morefish.22926/)
+* [Spigot Resource](https://www.spigotmc.org/resources/morefish.22926/)
