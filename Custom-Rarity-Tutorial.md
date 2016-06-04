@@ -1,0 +1,25 @@
+It's possible to change the odds of rarity and to create your own rarity, if you want it.
+
+```
+rarity-list:
+  rarity_name:
+    display-name: "Display name of the rarity"
+    chance: 70
+    color: "reset"
+    no-broadcast: true
+    no-display: true
+```
+
+`rarity_name` is the internal name of rarity.
+
+`display-name` is the name shown when the fishing message was sent.
+
+`chance` means the odds of appearing. Type of this value is double. Make sure that the sum of all chances is 100.
+
+`color` is the color of display text. See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html
+
+`no-broadcast` toggles announcing the fishing messages.  
+When this value is true, the fishing messages will be sent to only the player who caught the fish of this rarity.
+
+`no-display` toggles showing the display name on fishing messages.  
+When this value is true, %fishwithrarity% variable will return only the fish's name with color, without the rarity.  Refer to https://github.com/elsiff/MoreFish/wiki/Configuration#messages
