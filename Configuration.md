@@ -25,7 +25,7 @@ The message that would be sent when someone caught a fish.
 * %rarity% - The rarity of fish (upper case)
 * %raritycolor% - The color of rarity
 * %fish% - The name of fish
-* %fishwithrarity% - The text whose format is "RARITY Fish Name" (with color)
+* %fishwithrarity% - The text whose format is "[Rarity] [Fish Name]" (with color)
 
 `get-1st`
 
