@@ -34,6 +34,18 @@ End the fishing contest.
 **Sample:**
 /morefish stop
 
+## Rewards
+
+Edit the reward list of contest.
+
+**Required permission:**
+* morefish.admin
+
+**Usage:** rewards
+
+**Sample:**
+/morefish rewards
+
 ## Clear
 
 Clear the ranking of the contest.
