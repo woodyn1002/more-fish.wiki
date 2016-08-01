@@ -65,6 +65,16 @@ When it's set to '5', '/morefish top' command will show the ranking by 5th recor
 * %length% - The length of fish
 * %fish% - The name of fish
 
+`contest-reward`
+
+The message that would be sent when player gets the reward of contest.
+
+**Variables:**
+* %item% - The display name of reward item
+* %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
+* %number% - The numeric rank of player
+* %player% - The name of fisher
+
 ## Item Format
 
 `display-name: "%raritycolor%%fish%"`
