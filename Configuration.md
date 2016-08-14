@@ -7,7 +7,7 @@ Toggle the new version notice.
 `auto-start: false`
 
 Toggle starting the fishing contest when the plugin was enabled.  
-You can use the contest as your new server contents by using this function.
+You can use the contest as contents of your server by using this function.
 
 `only-for-contest: false`
 
