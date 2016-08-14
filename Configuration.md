@@ -103,7 +103,7 @@ The message that would be sent when player gets the cash prize of contest.
 
 **Variables:**
 * %amount% - The amount of given money
-* %format% - The formatted string with money and currency
+* %format% - The formatted string with money and currency (e.g. $10.00, 30 Dollars)
 * %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
 * %number% - The numeric rank of player
 * %player% - The name of fisher
