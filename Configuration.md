@@ -13,6 +13,28 @@ You can use the contest as your new server contents by using this function.
 
 If true, don't change the vanilla fishing unless the contest has started.
 
+## Auto-running
+
+`enable: false`
+
+Toggle auto-running feature. Using it, fishing contest starts periodically with predetermined timer.
+
+`required-players: 5`
+
+The minimum amount of players required to start contest.
+
+`timer: 300`
+
+Seconds for the time limit of contest.
+
+`delay: 3600`
+
+Seconds for the delay until contest starting after the plugin enables.
+
+`period: 3600`
+
+Seconds for the period between each starts of contest.
+
 ## Messages
 
 `catch-fish`
@@ -71,6 +93,17 @@ The message that would be sent when player gets the reward of contest.
 
 **Variables:**
 * %item% - The display name of reward item
+* %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
+* %number% - The numeric rank of player
+* %player% - The name of fisher
+
+`cash-prize`
+
+The message that would be sent when player gets the cash prize of contest.
+
+**Variables:**
+* %amount% - The amount of given money
+* %format% - The formatted string with money and currency
 * %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
 * %number% - The numeric rank of player
 * %player% - The name of fisher
