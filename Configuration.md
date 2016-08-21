@@ -13,6 +13,21 @@ You can use the contest as contents of your server by using this function.
 
 If true, don't change the vanilla fishing unless the contest has started.
 
+`no-fishing-unless-contest: false`
+
+When it's true, people can't fish unless the contest is ongoing.
+
+`contest-disabled-worlds: []`
+
+The list of worlds where players can't participate the contest.
+
+**Example for using this:**
+```
+contest-disabled-worlds:
+- 'world_nether'
+- 'world_the_end'
+```
+
 ## Auto-running
 
 `enable: false`
@@ -58,6 +73,10 @@ The message that would be sent when someone got new 1st.
 The way to send the messages.  
 '-1' means server broadcast, '0' is only for the player, and the positive number means the radius of announcing messages.  
 When this number is set to '100', the players in 100 blocks will receive the message.
+
+`no-fishing-allowed`
+
+The message that would be sent when someone try to fish but it wasn't allowed.
 
 `contest-start`
 
