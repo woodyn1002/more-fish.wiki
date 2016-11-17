@@ -52,80 +52,26 @@ Seconds for the period between each starts of contest.
 
 ## Messages
 
-`catch-fish`
-
-The message that would be sent when someone caught a fish.
-
-**Variables:**
-* %player% - The name of fisher
-* %length% - The length of fish
-* %rarity% - The rarity of fish (upper case)
-* %raritycolor% - The color of rarity
-* %fish% - The name of fish
-* %fishwithrarity% - The text whose format is "[Rarity] [Fish Name]" (with color)
-
-`get-1st`
-
-The message that would be sent when someone got new 1st.
-
-`announce: -1`
+`announce-catch: -1`
+`announce-new-1st: -1`
 
 The way to send the messages.  
-'-1' means server broadcast, '0' is only for the player, and the positive number means the radius of announcing messages.  
+'-1' means server broadcast, '0' is only for the catcher, and the positive number means the radius of announcing messages.  
 When this number is set to '100', the players in 100 blocks will receive the message.
 
-`no-fishing-allowed`
+`broadcast-start: true`
+`broadcast-stop: true`
 
-The message that would be sent when someone try to fish but it wasn't allowed.
+Announce the starting/stopping of fishing contest.
 
-`contest-start`
-
-The message that would be sent when the fishing contest started.
-
-`contest-stop`
-
-The message that would be sent when the fishing contest ended.
-
-`show-ranking: true`
+`show-top-when-stopping: true`
 
 Set whether the final ranking would be displayed when the contest ended.
 
-`contest-top`
-
-The message that would be sent when '/morefish top' command was sent.
-
-`ranking-limit: 3`
+`top-number: 3`
 
 The number of top records that would be displayed in the ranking.  
 When it's set to '5', '/morefish top' command will show the ranking by 5th record.
-
-**Variables:**
-* %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
-* %number% - The numeric rank of player
-* %player% - The name of fisher
-* %length% - The length of fish
-* %fish% - The name of fish
-
-`contest-reward`
-
-The message that would be sent when player gets the reward of contest.
-
-**Variables:**
-* %item% - The display name of reward item
-* %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
-* %number% - The numeric rank of player
-* %player% - The name of fisher
-
-`cash-prize`
-
-The message that would be sent when player gets the cash prize of contest.
-
-**Variables:**
-* %amount% - The amount of given money
-* %format% - The formatted string with money and currency (e.g. $10.00, 30 Dollars) (Warning: Error occurs with EssentialsEcon)
-* %ordinal% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
-* %number% - The numeric rank of player
-* %player% - The name of fisher
 
 ## Item Format
 
