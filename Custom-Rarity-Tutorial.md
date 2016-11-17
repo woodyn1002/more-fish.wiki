@@ -16,7 +16,7 @@ rarity-list:
 
 `chance` means the odds of appearing. Type of this value is double. Make sure that the sum of all chances is 100.
 
-`color` is the color of display text. See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html
+`color` is the color of display text. See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html
 
 `no-broadcast` toggles announcing the fishing messages.  
 When this value is true, the fishing messages will be sent to only the player who caught the fish of this rarity.
