@@ -9,6 +9,10 @@ Toggle the new version notice.
 Toggle starting the fishing contest when the plugin was enabled.  
 You can use the contest as contents of your server by using this function.
 
+`use-boss-bar: true`
+
+Enable the boss bar feature for showing left time of contest. Only works with 1.9+.
+
 `only-for-contest: false`
 
 If true, don't change the vanilla fishing unless the contest has started.
@@ -67,6 +71,11 @@ Announce the starting/stopping of fishing contest.
 `show-top-when-stopping: true`
 
 Set whether the final ranking would be displayed when the contest ended.
+
+`contest-bar-color: 'blue'`
+
+The color of boss bar for contest.  
+For color list, visit https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html
 
 `top-number: 3`
 
