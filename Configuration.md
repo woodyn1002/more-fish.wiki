@@ -1,5 +1,10 @@
 ## General
 
+`locale: 'en'`
+
+Locale of the files. Loads 'lang_<locale>.yml' for language file.  
+Supported languages: en, kr
+
 `check-update: true`
 
 Toggle the new version notice.
