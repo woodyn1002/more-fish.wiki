@@ -10,6 +10,7 @@ rarity_name:
     length-max: 1000
     length-min: 1
     icon: "RAW_FISH:1"
+    skip-item-format: false
     commands:
     - "whisper @p hello world!"
 ```
@@ -26,5 +27,7 @@ rarity_name:
 
 `icon` means the icon of your fish item.  
 The format is "MINECRAFT_ID|DURABILITY" (ex: 'minecraft:stone|1').
+
+`skip-item-format` makes your fish do not have the fish-item-format. Default value is `false`.
 
 `commands` is the list of commands which will be sent by server when the fish was caught. This value isn't always required.
