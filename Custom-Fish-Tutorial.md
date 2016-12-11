@@ -17,7 +17,7 @@ rarity_name:
 
 `rarity_name` means the rarity of your fish.
 
-`CustomName` means the internal name of your fish.
+`CustomFish` means the internal name of your fish.
 
 `display-name` means the display name of your fish.
 
