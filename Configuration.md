@@ -37,6 +37,10 @@ contest-disabled-worlds:
 - 'world_the_end'
 ```
 
+`replace-only-fish: false`
+
+Keep appearance of junk and treasure vanilla items on fishing.
+
 ## Auto-running
 
 `enable: false`
@@ -58,6 +62,21 @@ Seconds for the delay until contest starting after the plugin enables.
 `period: 3600`
 
 Seconds for the period between each starts of contest.
+
+## Fish Shop
+
+`enable: true`
+
+Enable the Fish Shop feature.
+
+`multiplier: 0.1`
+
+The multiplier to be used for calculating prices of fish.  
+(Price = (Length × Multiplier) + Additional Price From Rarity)
+
+`round-decimal-points: true`
+
+Round down the price. (e.g. $99.9 -> $99.0)
 
 ## Messages
 
