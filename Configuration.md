@@ -43,7 +43,8 @@ Keeps appearance of junk and treasure vanilla items on fishing.
 
 `save-records: false`
 
-Keeps fish records on stop of contest or server shutdown.
+Keeps fish records on stop of contest or server shutdown.  
+You must type '/mf clear' to clear records.
 
 ## Auto-running
 
