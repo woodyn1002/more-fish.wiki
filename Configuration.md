@@ -7,11 +7,11 @@ Supported languages: en, kr
 
 `check-update: true`
 
-Toggle the new version notice.
+Toggles the new version notice.
 
 `auto-start: false`
 
-Toggle starting the fishing contest when the plugin was enabled.  
+Toggles starting the fishing contest when the plugin was enabled.  
 You can use the contest as contents of your server by using this function.
 
 `use-boss-bar: true`
@@ -39,13 +39,17 @@ contest-disabled-worlds:
 
 `replace-only-fish: false`
 
-Keep appearance of junk and treasure vanilla items on fishing.
+Keeps appearance of junk and treasure vanilla items on fishing.
+
+`save-records: false`
+
+Keeps fish records on stop of contest or server shutdown.
 
 ## Auto-running
 
 `enable: false`
 
-Toggle auto-running feature. Using it, fishing contest starts periodically with predetermined timer.
+Toggles auto-running feature. Using it, fishing contest starts periodically with predetermined timer.
 
 `required-players: 5`
 
@@ -67,7 +71,7 @@ Seconds for the period between each starts of contest.
 
 `enable: true`
 
-Enable the Fish Shop feature.
+Enables the Fish Shop feature.
 
 `multiplier: 0.1`
 
@@ -90,7 +94,7 @@ When this number is set to '100', the players in 100 blocks will receive the mes
 `broadcast-start: true`
 `broadcast-stop: true`
 
-Announce the starting/stopping of fishing contest.
+Announces the starting/stopping of fishing contest.
 
 `show-top-when-stopping: true`
 
