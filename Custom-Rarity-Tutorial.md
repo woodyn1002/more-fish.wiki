@@ -4,6 +4,7 @@ It's possible to change the odds of rarity and to create your own rarity, if you
 rarity-list:
   rarity_name:
     display-name: "Display name of the rarity"
+    default: false
     chance: 70
     color: "reset"
     additional-price: 0.0
@@ -15,6 +16,8 @@ rarity-list:
 `rarity_name` is the internal name of rarity.
 
 `display-name` is the name shown when the fishing message was sent.
+
+`default` marks the rarity as default chance. (100% - <sum of other rarity chances>)
 
 `chance` means the odds of appearing. Type of this value is double. Make sure that the sum of all chances is 100.
 
