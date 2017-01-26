@@ -17,7 +17,7 @@ rarity-list:
 
 `display-name` is the name shown when the fishing message was sent.
 
-`default` marks the rarity as default chance. (100% - [sum of other rarity chances])
+`default` marks the rarity as the default chance. (100% - [sum of other rarity chances])
 
 `chance` means the odds of appearing. Type of this value is double. Make sure that the sum of all chances is 100.
 
