@@ -60,9 +60,9 @@ The minimum amount of players required to start contest.
 
 Seconds for the time limit of contest.
 
-`delay: 3600`
+`start-time`
 
-Seconds for the delay until contest starting after the plugin enables.
+The list of time when contest will start automatically.
 
 `period: 3600`
 
