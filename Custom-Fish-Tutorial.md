@@ -2,15 +2,14 @@ You can add your own fish with only your creativity.
 
 ```
 rarity_name:
-  CustomFish:
-    display-name: "Custom Fish"
+  StarryFish:
+    display-name: "Starry Fish"
     length-max: 1000
     length-min: 1
     icon:
       id: "minecraft:fish"
       amount: 1
       durability: 0
-      display-name: "Custom Fish"
       lore:
       - "&7first line"
       - "&8second line"
@@ -19,6 +18,8 @@ rarity_name:
     skip-item-format: false
     commands:
     - "whisper @p hello world!"
+    conditions:
+    - "time|night"
 ```
 
 `rarity_name` means the rarity of your fish.
@@ -38,7 +39,6 @@ Only `icon.id` path is required, and the others are optional.
 * id - minecraft id
 * amount - item amount
 * durability - data value (of dyes or tools)
-* display-name - display name
 * lore - lore
 * enchantments - item enchantments (format: "enchantment_id|level")
 * unbreakable - unbreakable option
@@ -48,3 +48,13 @@ Only `icon.id` path is required, and the others are optional.
 `skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is `false`.
 
 `commands` is the list of commands which will be sent by server when the fish was caught. This value isn't always required.
+
+`conditions` is the list of condition that affects emergence of the fish. The format is "condition_name|values...". You can put same type conditions multiply, like for two specific enchantments or three biomes requirement.
+
+**Conditions**
+* raining - **boolean** whether it's raining (ex. "raining|false")
+* thundering - **boolean** whether it's thundering (ex. "thundering|true")
+* time - **string [day, night]** whether it's day or night (ex. "time|night")
+* biome - **string [[biome names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)]** conditional biome that the catcher's in (ex. "biome|ocean")
+* enchantment - **string [ench ids] and integer [level]** required enchantments that the catcher's fishing rod must have. (ex. "enchantment|luck_of_the_sea|1")
+* level - **integer** required player level of the catcher.
