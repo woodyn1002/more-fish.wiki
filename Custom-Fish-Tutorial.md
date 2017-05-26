@@ -43,7 +43,7 @@ Only `icon.id` path is required, and the others are optional.
 * enchantments - item enchantments (format: "enchantment_id|level")
 * unbreakable - unbreakable option
 * skull-name - player name of skull items
-* skull-texture - URL for custom skull texture
+* skull-texture - Base64 code value for custom skull texture (e.g. eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmY5OWI1ODBkNDVhNzg0ZTdhOTY0ZTdkM2IxZjk3Y2VjZTc0OTExMTczYmQyMWMxZDdjNTZhY2RjMzg1ZWQ1In19fQ==)
 
 `skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is `false`.
 
