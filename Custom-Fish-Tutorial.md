@@ -55,6 +55,11 @@ Only `icon.id` path is required, and the others are optional.
 * raining - **boolean** whether it's raining (ex. "raining|false")
 * thundering - **boolean** whether it's thundering (ex. "thundering|true")
 * time - **string [day, night]** whether it's day or night (ex. "time|night")
-* biome - **string [[biome names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)]** conditional biome that the catcher's in (ex. "biome|ocean")
-* enchantment - **string [ench ids] and integer [level]** required enchantments that the catcher's fishing rod must have. (ex. "enchantment|luck_of_the_sea|1")
-* level - **integer** required player level of the catcher.
+* biome - **string [[biome name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)]** conditional biome that the catcher's in (ex. "biome|ocean")
+* enchantment - **string [ench id] and integer [level]** required enchantments that the catcher's fishing rod must have (ex. "enchantment|luck_of_the_sea|1")
+* level - **integer** required player level of the catcher
+* contest - **boolean** whether fishing contest is ongoing (ex. "contest|true")
+* potioneffect - **string [effect id] and integer [amplifier]** required potion effect and amplifier (amplifier starts with 0) (ex. "potioneffect|minecraft:luck|0")
+* height - **integer [min] and integer [max]** required specific y-axis (ex. "height|0|65")
+* mcmmo_skill - **string [skill type] and integer [level]** required skill level of the catcher (ex. "mcmmo_skill|fishing|10")
+* worldguard_region - **string** whether the catcher is in specific region (ex. "worldguard_region|fishery")
