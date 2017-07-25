@@ -92,6 +92,10 @@ The way to send the messages.
 '-1' means server broadcast, '0' is only for the catcher, and the positive number means the radius of announcing messages.  
 When this number is set to '100', the players in 100 blocks will receive the message.
 
+`only-announce-fishing-rod: false`
+
+If true, the fishing message will be announced only to players who are holding a fishing rod on their main hand.
+
 `broadcast-start: true`
 `broadcast-stop: true`
 
