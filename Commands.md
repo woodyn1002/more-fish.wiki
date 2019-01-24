@@ -1,4 +1,4 @@
-All commands should be start with "/morefish", "/mf", or "/fish".
+Every commands should be start with "/morefish", "/mf", or "/fish".
 
 ## Help
 
