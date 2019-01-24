@@ -46,6 +46,25 @@ Keeps appearance of junk and treasure vanilla items on fishing.
 Keeps fish records on stop of contest or server shutdown.  
 You must type '/mf clear' to clear records.
 
+## Contest Prizes
+
+Configures prizes which will be given to rank owners when fishing contest ends.  
+The type of this property is similar to a map. Keys infer range of rank numbers, and Values are lists of commands to be sent for prizing.
+
+**Example:**
+```
+contest-prizes: 
+  1:
+    commands:
+      - "say @p is 1st"
+  2~3:
+    commands:
+      - "say @p is 2nd~3rd"
+  4~:
+    commands:
+      - "say @p is 4th~"
+```
+
 ## Auto-running
 
 `enable: false`
@@ -82,6 +101,15 @@ The multiplier to be used for calculating prices of fish.
 `round-decimal-points: true`
 
 Round down the price. (e.g. $99.9 -> $99.0)
+
+`sign.title`
+
+Title of sign indicating that it is a sign for fish shop.
+
+`sign.creation`
+
+Title of sign being used for creating a fish shop sign.  
+When a permitted player edits a sign with this title, the sign will be transferred to a fish shop sign.
 
 ## Messages
 
