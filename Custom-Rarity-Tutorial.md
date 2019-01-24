@@ -37,4 +37,4 @@ When this value is true, %fish_with_rarity% variable will return only the fish's
 `firework` launches blue firework on catcher.
 
 `additional-price` is bonus price to be used for Fish Shop.  
-(Price = (Length × Multiplier) + <Additional Price From Rarity> + <Additional Price From Fish Type>)
+(Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)
