@@ -26,8 +26,9 @@ rarity-list:
 
 `commands` is the list of commands which will be sent by server when the fish was caught. This value isn't always required.
 
-`catch-announce` toggles announcing the fishing messages.  
-When this value is true, the fishing messages will be sent to only the player who caught the fish of this rarity.
+`catch-announce` set the way to send catching messages. This property is optional.  
+'-1' means server broadcast, '0' is only for the catcher, and the positive number means the radius of announcing messages.
+When this number is set to '100', the players in 100 blocks will receive the message.
 
 `skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is `false`.
 
