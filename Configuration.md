@@ -88,9 +88,10 @@ Round down the price. (e.g. $99.9 -> $99.0)
 `announce-catch: -1`
 `announce-new-1st: -1`
 
-The way to send the messages.  
+The default way to send the messages.  
 '-1' means server broadcast, '0' is only for the catcher, and the positive number means the radius of announcing messages.  
-When this number is set to '100', the players in 100 blocks will receive the message.
+When this number is set to '100', the players in 100 blocks will receive the message.  
+This value may be ignored if caught fish has own way to announce.
 
 `only-announce-fishing-rod: false`
 
@@ -117,14 +118,14 @@ When it's set to '5', '/morefish top' command will show the ranking by 5th recor
 
 ## Item Format
 
-`display-name: "%raritycolor%%fish%"`
+`display-name: "%rarity_color%%fish%"`
 
 The display name of fish item.
 
 **Variables:**
 * %player% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
 * %rarity% - The rarity of fish (upper case)
-* %raritycolor% - The color of rarity
+* %rarity_color% - The color of rarity
 * %fish% - The name of fish
 
 ```
@@ -138,10 +139,10 @@ The lore of fish item.
 **Variables:**
 * %player% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
 * %rarity% - The rarity of fish (upper case)
-* %raritycolor% - The color of rarity
+* %rarity_color% - The color of rarity
 * %length% - The length of fish
 * %fish% - The name of fish
-* %date% - The date when the fish was caught
+* other placeholders from PlaceholderAPI plugin
 
 ## Fish List
 
