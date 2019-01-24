@@ -9,42 +9,43 @@ Display help for the plugin.
 **Sample:**
 /morefish help
 
-## Start
+## Begin
 
-Start the fishing contest.
+Begin the fishing contest.
 
 **Required permission:**
 * morefish.admin
 
-**Usage:** start (runningTime)
+**Usage:** begin (runningTime)
 * runningTime - The running time of the contest. Its unit is seconds.
 
 **Sample:**
-/morefish start 300 - Hold the fishing contest for 5 minutes.
+/morefish start
+/morefish begin 300 - Hold the fishing contest for 5 minutes.
 
-## Stop
+## Suspend
 
-End the fishing contest.
-
-**Required permission:**
-* morefish.admin
-
-**Usage:** stop
-
-**Sample:**
-/morefish stop
-
-## Rewards
-
-Edit the reward list of contest.
+Suspend the fishing contest. Prizing and announcing ranking would be skipped.
 
 **Required permission:**
 * morefish.admin
 
-**Usage:** rewards
+**Usage:** suspend
 
 **Sample:**
-/morefish rewards
+/morefish suspend
+
+## End
+
+End the fishing contest. Give prizes and announce ranking to players.
+
+**Required permission:**
+* morefish.admin
+
+**Usage:** end
+
+**Sample:**
+/morefish end
 
 ## Clear
 
@@ -60,7 +61,7 @@ Clear the ranking of the contest.
 
 ## Reload
 
-Reload the plugin configuration.
+Reload the configuration files. Some features may require the server reboot.
 
 **Required permission:**
 * morefish.admin
@@ -81,3 +82,18 @@ Display the records of the fishing contest.
 
 **Sample:**
 /morefish top
+/morefish ranking
+
+## Shop
+
+Open the fish shop. If the variable 'player' is specified, display the shop to that player (requires 'morefish.admin' permission).
+
+**Usage:** shop [player]
+
+**Sample:**
+/fish shop
+/morefish shop Notch
+
+## Rewards
+
+This command has been removed on 3.0.0 release. Edit config.yml instead.
