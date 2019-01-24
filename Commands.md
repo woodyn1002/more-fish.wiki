@@ -20,8 +20,8 @@ Begin the fishing contest.
 * runningTime - The running time of the contest. Its unit is seconds.
 
 **Sample:**
-/morefish start
-/morefish begin 300 - Hold the fishing contest for 5 minutes.
+* /morefish start
+* /morefish begin 300 - Hold the fishing contest for 5 minutes.
 
 ## Suspend
 
@@ -81,8 +81,8 @@ Display the records of the fishing contest.
 **Usage:** top
 
 **Sample:**
-/morefish top
-/morefish ranking
+* /morefish top
+* /morefish ranking
 
 ## Shop
 
@@ -91,8 +91,8 @@ Open the fish shop. If the variable 'player' is specified, display the shop to t
 **Usage:** shop [player]
 
 **Sample:**
-/fish shop
-/morefish shop Notch
+* /fish shop
+* /morefish shop Notch
 
 ## Rewards
 
