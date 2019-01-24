@@ -7,10 +7,11 @@ rarity-list:
     default: false
     chance: 70
     color: "reset"
-    additional-price: 0.0
-    no-broadcast: true
+    catch-announce: 0
+    skip-item-format: false
     no-display: true
     firework: false
+    additional-price: 0.0
 ```
 
 `rarity_name` is the internal name of rarity.
@@ -23,13 +24,17 @@ rarity-list:
 
 `color` is the color of display text. See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html
 
-`additional-price` is bonus price to be used for Fish Shop.  
-(Price = (Length × Multiplier) + Additional Price From Rarity)
+`commands` is the list of commands which will be sent by server when the fish was caught. This value isn't always required.
 
-`no-broadcast` toggles announcing the fishing messages.  
+`catch-announce` toggles announcing the fishing messages.  
 When this value is true, the fishing messages will be sent to only the player who caught the fish of this rarity.
 
+`skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is `false`.
+
 `no-display` toggles showing the display name on fishing messages.  
-When this value is true, %fishwithrarity% variable will return only the fish's name with color, without the rarity.  Refer to https://github.com/elsiff/MoreFish/wiki/Configuration#messages
+When this value is true, %fish_with_rarity% variable will return only the fish's name with color, without the rarity.  Refer to https://github.com/elsiff/MoreFish/wiki/Configuration#messages
 
 `firework` launches blue firework on catcher.
+
+`additional-price` is bonus price to be used for Fish Shop.  
+(Price = (Length × Multiplier) + <Additional Price From Rarity> + <Additional Price From Fish Type>)
