@@ -52,16 +52,6 @@ When this number is set to '100', the players in 100 blocks will receive the mes
 
 `conditions` is the list of condition that affects emergence of the fish. The format is "condition-name|values...". You can put same type conditions multiply, like for two specific enchantments.
 
-`skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is from rarity.
-
-`no-display` toggles showing the display name on fishing messages. Default value is from rarity.  
-When this value is true, %fish_with_rarity% variable will return only the fish's name with color, without the rarity.  Refer to https://github.com/elsiff/MoreFish/wiki/Configuration#messages
-
-`firework` launches blue firework on catcher. Default value is from rarity.
-
-`additional-price` is bonus price to be used for Fish Shop.  
-(Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)
-
 **Conditions**
 * raining - **boolean** whether it's raining (ex. "raining|false")
 * thundering - **boolean** whether it's thundering (ex. "thundering|true")
@@ -74,3 +64,13 @@ When this value is true, %fish_with_rarity% variable will return only the fish's
 * location-y - **integer [min] and integer [max]** required specific y-axis (ex. "location-y|0|65")
 * mcmmo-skill - **string [skill type] and integer [level]** required skill level of the catcher (ex. "mcmmo-skill|fishing|10")
 * worldguard-region - **string** whether the catcher is in specific region (ex. "worldguard-region|fishery")
+
+`skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is from rarity.
+
+`no-display` toggles showing the display name on fishing messages. Default value is from rarity.  
+When this value is true, %fish_with_rarity% variable will return only the fish's name with color, without the rarity.  Refer to https://github.com/elsiff/MoreFish/wiki/Configuration#messages
+
+`firework` launches blue firework on catcher. Default value is from rarity.
+
+`additional-price` is bonus price to be used for Fish Shop.  
+(Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)
