@@ -150,12 +150,6 @@ When it's set to '5', '/morefish top' command will show the ranking by 5th recor
 
 The display name of fish item.
 
-**Variables:**
-* %player% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
-* %rarity% - The rarity of fish (upper case)
-* %rarity_color% - The color of rarity
-* %fish% - The name of fish
-
 ```
 lore:
 - "&7%length%cm"
@@ -164,7 +158,7 @@ lore:
 
 The lore of fish item.
 
-**Variables:**
+**Variables for both properties:**
 * %player% - The ordinal of player's rank (e.g. 1st, 2nd, 3rd, 4th)
 * %rarity% - The rarity of fish (upper case)
 * %rarity_color% - The color of rarity
