@@ -171,7 +171,7 @@ The lore of fish item.
 The list of custom fish. You can edit it to taste.  
 For details, see [Custom Fish Tutorial](https://github.com/elsiff/MoreFish/wiki/Custom-Fish-Tutorial).
 
-## Lang
+## Language File
 
 You may edit the all in-game messages through your 'lang_xx.yml' file, including the prefix of messages.  
 Placeholders from PlaceholderAPI are also supported. But some messages may not support placeholders using a player. (e.g. ranking information messages don't support %player_level% as the record owner can be offline)
