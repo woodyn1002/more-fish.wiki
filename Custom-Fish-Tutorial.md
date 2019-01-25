@@ -56,7 +56,7 @@ When this number is set to '100', the players in 100 blocks will receive the mes
 * raining - **boolean** whether it's raining (ex. "raining|false")
 * thundering - **boolean** whether it's thundering (ex. "thundering|true")
 * time - **string [day, night]** whether it's day or night (ex. "time|night")
-* biome - **string [[biome name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)]** conditional biome that the catcher's in (ex. "biome|ocean")
+* biome - **strings... [[biome names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)]** conditional biomes where the catcher should be in one of them (ex. "biome|jungle|jungle_edge|jungle_hills|modified_jungle|modified_jungle_edge")
 * enchantment - **string [ench id] and integer [level]** required enchantments that the catcher's fishing rod must have (ex. "enchantment|luck_of_the_sea|1")
 * level - **integer** required xp level of the catcher
 * contest - **boolean** whether fishing contest is ongoing (ex. "contest|true")
